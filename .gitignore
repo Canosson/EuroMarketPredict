@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (large files — re-download via download_data.py)
+data/*.csv
+
+# Trained models (large binaries — re-train via notebooks)
+outputs/models/*.pkl
+
+# Temp / OS
+.DS_Store
+~$*
+*.tmp
+*.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Playwright artifacts
+.playwright-mcp/
